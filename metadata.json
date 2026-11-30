@@ -1,0 +1,6 @@
+{
+  "name": "SplitTreat",
+  "description": "Personal & flatmate expense splitting app with playful Party Tax gamification, smart debt simplification, and spending insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

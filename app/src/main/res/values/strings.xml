@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">SplitTreat</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_my_flat">My Flat</string>
+    <string name="nav_insights">Insights</string>
+    <string name="nav_party_zone">Party Zone</string>
+    <string name="cd_notifications">Notifications</string>
+    <string name="cd_profile">Profile</string>
+    <string name="cd_quick_add">Quick Add Expense</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_logo">SplitTreat Logo</string>
+    <string name="home_greeting">Hey Rohan</string>
+    <string name="home_subtitle">Here\'s your monthly money flow</string>
+    <string name="home_total_monthly_spend">TOTAL MONTHLY SPEND</string>
+    <string name="home_where_money_went">Where Your Money Went</string>
+    <string name="home_recent_transactions">Recent Transactions</string>
+    <string name="home_see_all">See All</string>
+    <string name="flat_net_standing">NET FLAT STANDING</string>
+    <string name="flat_settle_up">Settle Up</string>
+    <string name="flat_needs_approval">Needs Your Approval</string>
+    <string name="flat_approved_bills">Approved Shared Bills</string>
+    <string name="quick_add_title">Quick Add Expense</string>
+    <string name="reject_title">Expense Details</string>
+    <string name="settle_title">Settle Up Flow</string>
+    <string name="insights_title">Spending Insights</string>
+    <string name="party_title">Party Zone</string>
+</resources>

@@ -1,0 +1,559 @@
+<!DOCTYPE html><html class="h-full dark" lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"><meta content="mobile_tab" name="shell-type"><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">
+  tailwind.config = {
+    darkMode: "class",
+    theme: {
+      extend: {
+        "colors": {
+          "tertiary": "#ffb2b7",
+          "on-primary-fixed-variant": "#2f2ebe",
+          "on-secondary": "#003824",
+          "tertiary-container": "#ff516a",
+          "tertiary-fixed": "#ffdadb",
+          "secondary-container": "#00a572",
+          "on-surface": "#dce2f7",
+          "on-secondary-fixed-variant": "#005236",
+          "primary-container": "#8083ff",
+          "primary-fixed": "#e1e0ff",
+          "surface-tint": "#c0c1ff",
+          "on-tertiary": "#67001b",
+          "primary-fixed-dim": "#c0c1ff",
+          "on-primary-container": "#0d0096",
+          "error-container": "#93000a",
+          "on-background": "#dce2f7",
+          "error": "#ffb4ab",
+          "secondary": "#4edea3",
+          "on-tertiary-fixed-variant": "#92002a",
+          "secondary-fixed": "#6ffbbe",
+          "surface-container": "#191f2f",
+          "on-tertiary-fixed": "#40000d",
+          "inverse-on-surface": "#293040",
+          "on-error": "#690005",
+          "surface-bright": "#323949",
+          "surface-container-low": "#141b2b",
+          "surface-container-high": "#232a3a",
+          "secondary-fixed-dim": "#4edea3",
+          "surface-container-lowest": "#070e1d",
+          "surface": "#0c1322",
+          "on-secondary-container": "#00311f",
+          "background": "#0c1322",
+          "on-surface-variant": "#c7c4d7",
+          "outline-variant": "#464554",
+          "outline": "#908fa0",
+          "on-secondary-fixed": "#002113",
+          "on-tertiary-container": "#5b0017",
+          "surface-dim": "#0c1322",
+          "on-error-container": "#ffdad6",
+          "inverse-primary": "#494bd6",
+          "tertiary-fixed-dim": "#ffb2b7",
+          "primary": "#c0c1ff",
+          "surface-variant": "#2e3545",
+          "on-primary-fixed": "#07006c",
+          "surface-container-highest": "#2e3545",
+          "on-primary": "#1000a9",
+          "inverse-surface": "#dce2f7"
+        },
+        "borderRadius": {
+          "DEFAULT": "0.25rem",
+          "lg": "0.5rem",
+          "xl": "0.75rem",
+          "full": "9999px"
+        },
+        "spacing": {
+          "space-sm": "0.5rem",
+          "space-lg": "1.5rem",
+          "space-xs": "0.25rem",
+          "space-xl": "2.5rem",
+          "margin-tablet": "2rem",
+          "margin": "1rem",
+          "gutter": "1rem",
+          "margin-desktop": "3rem",
+          "gutter-desktop": "1.5rem",
+          "space-md": "1rem"
+        },
+        "fontFamily": {
+          "display-lg-mobile": [
+            "Space Grotesk", "Plus Jakarta Sans"
+          ],
+          "body-sm": [
+            "Plus Jakarta Sans", "sans-serif"
+          ],
+          "headline-lg-mobile": [
+            "Space Grotesk", "Plus Jakarta Sans"
+          ],
+          "label-md": [
+            "Plus Jakarta Sans", "monospace"
+          ],
+          "headline-sm": [
+            "Space Grotesk", "Plus Jakarta Sans"
+          ],
+          "body-md": [
+            "Plus Jakarta Sans", "sans-serif"
+          ],
+          "headline-lg": [
+            "Space Grotesk", "Plus Jakarta Sans"
+          ],
+          "display-lg": [
+            "Space Grotesk", "Plus Jakarta Sans"
+          ],
+          "label-sm": [
+            "Plus Jakarta Sans", "monospace"
+          ],
+          "body-lg": [
+            "Plus Jakarta Sans", "sans-serif"
+          ],
+          "label-lg": [
+            "Plus Jakarta Sans", "sans-serif"
+          ],
+          "headline-md": [
+            "Space Grotesk", "Plus Jakarta Sans"
+          ]
+        },
+        "fontSize": {
+          "display-lg-mobile": [
+            "36px",
+            {
+              "lineHeight": "44px",
+              "letterSpacing": "-0.02em",
+              "fontWeight": "700"
+            }
+          ],
+          "body-sm": [
+            "13px",
+            {
+              "lineHeight": "18px",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-lg-mobile": [
+            "26px",
+            {
+              "lineHeight": "34px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "600"
+            }
+          ],
+          "label-md": [
+            "12px",
+            {
+              "lineHeight": "16px",
+              "letterSpacing": "0.03em",
+              "fontWeight": "500"
+            }
+          ],
+          "headline-sm": [
+            "20px",
+            {
+              "lineHeight": "28px",
+              "letterSpacing": "0em",
+              "fontWeight": "600"
+            }
+          ],
+          "body-md": [
+            "15px",
+            {
+              "lineHeight": "22px",
+              "fontWeight": "400"
+            }
+          ],
+          "headline-lg": [
+            "32px",
+            {
+              "lineHeight": "40px",
+              "letterSpacing": "-0.01em",
+              "fontWeight": "600"
+            }
+          ],
+          "display-lg": [
+            "56px",
+            {
+              "lineHeight": "64px",
+              "letterSpacing": "-0.02em",
+              "fontWeight": "700"
+            }
+          ],
+          "label-sm": [
+            "10px",
+            {
+              "lineHeight": "14px",
+              "letterSpacing": "0.05em",
+              "fontWeight": "600"
+            }
+          ],
+          "body-lg": [
+            "18px",
+            {
+              "lineHeight": "28px",
+              "fontWeight": "400"
+            }
+          ],
+          "label-lg": [
+            "14px",
+            {
+              "lineHeight": "20px",
+              "letterSpacing": "0.02em",
+              "fontWeight": "500"
+            }
+          ],
+          "headline-md": [
+            "24px",
+            {
+              "lineHeight": "32px",
+              "letterSpacing": "0em",
+              "fontWeight": "600"
+            }
+          ]
+        }
+      },
+    },
+  }
+</script><style>@layer base{html,body{width:100%;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+<style id="neon-party-glow-styles">@keyframes neon-party-pulse { 0%, 100% { box-shadow: 0 0 12px rgba(245, 158, 11, 0.55), 0 0 28px rgba(236, 72, 153, 0.45); } 50% { box-shadow: 0 0 22px rgba(245, 158, 11, 0.85), 0 0 45px rgba(236, 72, 153, 0.75); } } @keyframes neon-avatar-pulse { 0%, 100% { box-shadow: 0 0 10px rgba(255, 81, 106, 0.6), 0 0 20px rgba(245, 158, 11, 0.5); } 50% { box-shadow: 0 0 20px rgba(255, 81, 106, 0.9), 0 0 35px rgba(245, 158, 11, 0.8); } } @keyframes neon-btn-pulse { 0%, 100% { box-shadow: 0 0 8px rgba(255, 81, 106, 0.4), inset 0 0 8px rgba(255, 81, 106, 0.2); } 50% { box-shadow: 0 0 18px rgba(255, 81, 106, 0.8), 0 0 28px rgba(245, 158, 11, 0.5), inset 0 0 12px rgba(255, 81, 106, 0.4); } } .neon-party-glow { animation: neon-party-pulse 0.9s ease-in-out infinite; } .neon-avatar-glow { animation: neon-avatar-pulse 0.8s ease-in-out infinite; } .neon-tax-btn { animation: neon-btn-pulse 1s ease-in-out infinite; }</style></head><body class="bg-surface font-body-md text-on-surface antialiased flex flex-col min-h-screen selection:bg-primary-container selection:text-white"><header class="fixed top-0 w-full z-50 bg-[#0B0F19]/90 backdrop-blur-xl border-b border-[#1F2937]/80 shadow-[0_1px_12px_rgba(0,0,0,0.4)]"><div class="w-full flex items-center justify-between px-margin pt-safe h-6 text-[#9CA3AF]"><span class="font-label-sm text-label-sm font-bold tracking-tight text-white">9:41</span><div class="flex items-center gap-1.5"><span class="material-symbols-outlined text-[16px]">signal_cellular_4_bar</span><span class="material-symbols-outlined text-[16px]">wifi</span><span class="material-symbols-outlined text-[18px]">battery_full</span></div></div><div class="h-14 px-margin flex items-center justify-between"><div class="flex items-center gap-space-sm"><img alt="SplitTreat Logo" class="h-8 w-auto object-contain rounded" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAY9Savg_7te_Ocg-ZARENajd2_N3HJuFf99zs6VnLISF5HGTnse8kBJ3DC5dN7hRKt6Tqb86gi4TlaicGNlis6WwwZTDPhc6XAW8gzv6ySZ56F4mzcEAjvN0gnwp2ABn-7y2Fnt9qQ97ih3QfZnIP4Rszmgv5ICJJkngBtLYLsvAa9eGD97R-G1ykZztIoEnvDzDvqNilmsPa2ATStr-mQn1wwYh_jOONhRXGYQY4N"><h1 class="font-headline-sm text-headline-sm text-white font-bold tracking-tight">My Flat</h1></div><div class="flex items-center gap-space-sm"><button aria-label="Notifications" class="min-w-[44px] min-h-[44px] flex items-center justify-center rounded-full text-[#9CA3AF] hover:bg-[#1F2937] hover:text-white transition-colors"><span class="material-symbols-outlined text-[24px]">notifications</span></button><div class="min-w-[44px] min-h-[44px] flex items-center justify-center"><img alt="Profile" class="w-8 h-8 rounded-full object-cover ring-2 ring-primary/40" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDP5C_-IEEIxPFSekexJ-rm-ykYaNjlB8kzJOSeXZmKnHgFJya9nstL0UglrlLlBPNNw6tN2sEL000E9cQoYo2f2ULfmBN6OmznEXccjMFoyimsw1BN0zSw3NyMfwbtgvB5IlaH_nHinucRMxTNA8u4zTMrP5UhwcpP4xkh2qxFhFbLHFZv2Qbg8rR8YF9FeY5vSLGVKWE63bdjcrjha-tSwKc0y8BrOZrY7i-9UW5u"></div></div></div></header><main class="flex-1 flex flex-col relative w-full px-margin pt-20 pb-28 bg-[#0B0F19]"><div class="flex flex-col w-full gap-space-md">
+<!-- Top Flat Switcher & Action Header -->
+<div class="flex items-center justify-between gap-space-sm pt-1">
+<div class="relative inline-block">
+<button class="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#161F30] border border-[#374151]/80 text-[#F9FAFB] font-headline-sm text-[15px] shadow-sm active:scale-95 transition-all" id="flatSwitcherBtn">
+<span class="material-symbols-outlined text-[18px] text-primary" style="font-variation-settings: 'FILL' 1;">apartment</span>
+<span class="font-bold tracking-tight text-white">Flat 402B</span>
+<span class="text-[#9CA3AF] font-normal text-body-sm">• 4 members</span>
+<span class="material-symbols-outlined text-[18px] text-[#9CA3AF]">expand_more</span>
+</button>
+</div>
+<button class="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-[#00a572] text-[#002113] font-label-md text-label-md font-bold shadow-[0_2px_12px_rgba(78,222,163,0.25)] active:scale-95 transition-all" id="quickSettleBtn">
+<span class="material-symbols-outlined text-[16px] text-white">bolt</span>
+<span class="text-white font-bold">Settle Up</span>
+<span class="material-symbols-outlined text-[14px] text-white">account_balance</span>
+</button>
+</div>
+<!-- Net Flat Balance Hero Bento Card -->
+<div class="relative overflow-hidden rounded-xl bg-[#161F30] border border-[#374151] p-space-md shadow-lg">
+<div class="absolute -right-12 -top-12 w-36 h-36 rounded-full bg-secondary/15 blur-2xl pointer-events-none"></div>
+<div class="absolute -left-10 -bottom-10 w-32 h-32 rounded-full bg-primary/20 blur-xl pointer-events-none"></div>
+<div class="relative flex flex-col gap-space-sm">
+<div class="flex items-center justify-between">
+<span class="font-label-md text-label-md text-[#9CA3AF] tracking-wider uppercase font-semibold">Net Flat Standing</span>
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-[#005236]/70 border border-secondary/40 text-secondary font-label-sm text-label-sm font-bold">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary animate-pulse"></span> All Active
+        </span>
+</div>
+<div class="flex flex-col">
+<span class="font-body-md text-body-md text-[#9CA3AF]">Overall, you are owed</span>
+<div class="flex items-baseline gap-2 pt-0.5">
+<span class="font-headline-lg text-[34px] leading-tight text-secondary font-bold tracking-tight">₹1,850</span>
+<span class="font-label-sm text-label-sm text-secondary font-bold bg-[#005236]/60 border border-secondary/30 px-2 py-0.5 rounded">Net Credit</span>
+</div>
+</div>
+<!-- Roommates Mini Ledger Carousel -->
+<div class="pt-2 mt-1">
+<div class="flex items-center justify-between gap-2 overflow-x-auto pb-1 scrollbar-none">
+<!-- Rohan (You) -->
+<div class="flex flex-col items-center min-w-[72px] bg-[#111827] border border-[#374151]/70 rounded-lg p-2 gap-1.5 shadow-sm">
+<div class="relative">
+<img class="w-11 h-11 rounded-full object-cover ring-2 ring-primary/40 shadow-sm" data-alt="Close up warm studio portrait of Rohan, a stylish Indian young man in his twenties smiling, casual modern aesthetic with soft studio ambient lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzALhGU9O2Jp6cg2lBo8auSveR7JfqwcHBYAqdtCQ9S1OR6aj6MwRXbEWkRfo5nJd2NkBtjg-PaNAw2zkEH2oKZgW-Mdsgnuf_cZANr64FyTjUlu36I5Fz_2uCwueaDQWiP3JcyZEDmBUvh1T-ZSNI2xpN-5CQVXotcuR9gtgW9B25KXaOOiFvx2OuEexezvWIPzVZ4oIoho4xJzET0nqVBm1ARs0lZCNyzUQnPJKx">
+<span class="absolute -bottom-1 -right-1 flex h-4 w-4 items-center justify-center rounded-full bg-primary-container text-[10px] text-white font-bold">★</span>
+</div>
+<span class="font-label-sm text-label-sm text-[#F9FAFB] font-semibold truncate max-w-[64px]">Rohan (You)</span>
+<span class="px-2 py-0.5 rounded-full bg-primary-container/20 border border-primary/40 text-primary font-label-sm text-[10px] font-bold">Owner</span>
+</div>
+<!-- Priya -->
+<div class="flex flex-col items-center min-w-[72px] bg-[#111827] border border-[#374151]/70 rounded-lg p-2 gap-1.5 shadow-sm">
+<div class="relative">
+<img class="w-11 h-11 rounded-full object-cover ring-1 ring-[#374151] shadow-sm" data-alt="Charming candid portrait of Priya, young Indian professional woman with tied hair smiling warmly, urban apartment indoor aesthetic with natural sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYXSwiCPceN8B19fNBJhsq4aKUHwI_gjoWcs-FGpa4iWESKnx-M9pw_zhC3L8dN90UxeBYe6dleRxmyTA3DubU6vetLwZaWE6VyxWruz-ZuCUUOJUJ5ubA1Nq3Oy0PxTaQ6Q__dA1FArpmxci2Hw6-SGmLBcXnG6xbI_Vt5NK680yhyJ3h1SsUHoD9jKtM-nlnUij56OEQ_XDHExC9MwfCJD-gtMHGsxwwSSmsUDsU">
+</div>
+<span class="font-label-sm text-label-sm text-[#F9FAFB] font-semibold truncate max-w-[64px]">Priya</span>
+<span class="px-2 py-0.5 rounded-full bg-[#005236]/80 border border-secondary/40 text-secondary font-label-sm text-[10px] font-bold">+₹950</span>
+</div>
+<!-- Vikram (In Party Debt) -->
+<div class="flex flex-col items-center min-w-[72px] bg-[#111827] border border-tertiary-container/30 rounded-lg p-2 gap-1.5 shadow-sm">
+<div class="relative">
+<img class="w-11 h-11 rounded-full object-cover ring-2 ring-tertiary-container/60 shadow-sm" data-alt="Portrait of Vikram, a cheerful 24 year old Indian guy laughing candidly, wearing casual streetwear in a modern apartment background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsuojHu3TTQg-7Ioavs6am3uE9Wmyu59eT7irV4icwEUkFHBXZRpdM6OfPbia-eliJ0tRn_P0U_lPlEpW-IJ_T2BY1hhR16ZGEDUrFr-dTgzKHmpF5ik7lHs0PslLaKEzmB3qtN-ocqJI44XD_AZhv-Ta3oGsgjoovy9LkfHGeKlkuDdAXsEJlVRHEbhtccMZGj8lkNVMU6QwBb6aGyn3iaH9FIUPPBVRCy1Lenxb8">
+<span class="absolute -top-2.5 -right-1 text-[16px] animate-bounce">🥳</span>
+</div>
+<span class="font-label-sm text-label-sm text-[#F9FAFB] font-semibold truncate max-w-[64px]">Vikram</span>
+<span class="px-2 py-0.5 rounded-full bg-error-container/60 border border-tertiary/40 text-tertiary font-label-sm text-[10px] font-bold">-₹300</span>
+</div>
+<!-- Ananya -->
+<div class="flex flex-col items-center min-w-[72px] bg-[#111827] border border-[#374151]/70 rounded-lg p-2 gap-1.5 shadow-sm">
+<div class="relative">
+<img class="w-11 h-11 rounded-full object-cover ring-1 ring-[#374151] shadow-sm" data-alt="Headshot of Ananya, young Indian creative designer with stylish glasses and bright friendly smile against contemporary minimalist background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLMivn1XAk4YBAYg_G57DQJUot_U43ltdJIfdquabaJ5yXDJXR9eLUSMk56iXFbQ6lesNMQ-pLldU5cgoPizPOBl8503Aupxs54q0ikgXPTu3MuJwsmyvw8mtV0zUdjYWKjIS_SWWLTRmXth2uM0sLxwml8yc5d6RzrtfC6yNwnBcxvLGdGKiW6g6dSoxFGWo4r-PoEE8KgoH8xOeGa-bHz8rnq8p19NwMie7ypaBe">
+</div>
+<span class="font-label-sm text-label-sm text-[#F9FAFB] font-semibold truncate max-w-[64px]">Ananya</span>
+<span class="px-2 py-0.5 rounded-full bg-[#005236]/80 border border-secondary/40 text-secondary font-label-sm text-[10px] font-bold">+₹900</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Funny "Party Wall of Shame" Alert Banner (Retained Vibrant Amber-to-Pink gradient with high contrast) -->
+<div class="relative overflow-hidden rounded-xl bg-gradient-to-r from-amber-500 via-rose-500 to-pink-500 p-4 text-white shadow-xl border border-rose-400/30 neon-party-glow" id="partyShameBanner">
+<div class="absolute -right-4 -bottom-6 text-white/15 select-none pointer-events-none">
+<span class="material-symbols-outlined text-[110px]">celebration</span>
+</div>
+<div class="relative flex items-start gap-3">
+<!-- Culprit Avatar with animated hat badge -->
+<div class="relative shrink-0">
+<div class="w-13 h-13 rounded-full p-0.5 bg-white/40 backdrop-blur-sm shadow-md neon-avatar-glow">
+<img class="w-12 h-12 rounded-full object-cover" data-alt="Playful portrait avatar of a flatmate making a guilty funny face holding a slice of pizza, vibrant colorful lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAqYbSece-LkCpddEZreT76099BV1wix8gb-JyXdYMiIjhus4g9Kh_H10gE0fX1vqGu4VrKhh5sGZIMy99fiAb_-IC9jB4uukWNNUmCJrcRzFs27LV8phhyFj9jVLzrxcA5Fw4_zAdPr-bY_FT79mhpk3FuQeMxp5RWDFZjFMyHf68yRnQJUKiMOuugQkM-zwLweXUc1NQLT5avua0dNV725uZ9TK9WN70UzgGrG73">
+</div>
+<div class="absolute -top-3 -right-2 flex h-6 w-6 items-center justify-center rounded-full bg-white shadow-md text-[13px]" style="filter: drop-shadow(rgb(245, 158, 11) 0px 0px 8px) drop-shadow(rgb(236, 72, 153) 0px 0px 14px);">
+          🎉
+        </div>
+</div>
+<!-- Copy Details -->
+<div class="flex-1 min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-label-sm text-label-sm tracking-wide uppercase px-2 py-0.5 rounded-full bg-white/20 backdrop-blur-md font-bold text-white shadow-sm">Flat Penalty Zone</span>
+<span class="font-label-sm text-label-sm text-white/90">2d ago</span>
+</div>
+<h2 class="font-headline-sm text-title-md font-bold leading-tight mt-1 text-white drop-shadow">
+          Vikram rejected an expense — Owes a Party! 🍕
+        </h2>
+<p class="font-body-sm text-body-sm text-white/95 mt-0.5 leading-snug">
+          Rejected: <span class="font-semibold text-white underline decoration-white/50">Zomato Midnight Craving (₹960)</span>. Flat rules dictate: Party Duty is locked!
+        </p>
+<div class="flex items-center gap-2 mt-3">
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-white text-gray-900 font-label-md text-label-md font-bold shadow-md active:scale-95 transition-all" id="nudgeVikramBtn">
+<span class="material-symbols-outlined text-[16px] text-tertiary-container">notifications_active</span>
+<span>Nudge Vikram 🔔</span>
+</button>
+<button class="px-3 py-1.5 rounded-full bg-black/20 hover:bg-black/35 text-white font-label-md text-label-md font-semibold transition-colors border border-white/20" id="viewPenaltyRuleBtn">
+            Rulebook
+          </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Priority Pending Approval Action Card (Elevated Dark Surface) -->
+<div class="relative rounded-xl bg-[#161F30] border border-[#374151] p-space-md shadow-lg transition-all duration-300" id="pendingApprovalCard">
+<div class="flex items-center justify-between gap-2 pb-2">
+<div class="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-primary/15 border border-primary/40 text-primary font-label-sm text-label-sm font-bold">
+<span class="material-symbols-outlined text-[15px] animate-pulse">hourglass_top</span>
+<span>Needs Your Approval</span>
+</div>
+<span class="font-label-sm text-label-sm text-[#9CA3AF] font-medium">Added by Priya</span>
+</div>
+<!-- Bill Specifics -->
+<div class="flex items-start justify-between gap-3 pt-1">
+<div class="flex items-center gap-3">
+<div class="w-12 h-12 rounded-xl bg-[#111827] border border-[#374151] flex items-center justify-center text-primary shrink-0 shadow-inner">
+<span class="material-symbols-outlined text-[26px]">local_grocery_store</span>
+</div>
+<div class="flex flex-col min-w-0">
+<h3 class="font-headline-sm text-headline-sm text-white font-bold truncate">Blinkit Groceries</h3>
+<span class="font-body-sm text-body-sm text-[#9CA3AF]">Milk, snacks, cold brews &amp; eggs</span>
+</div>
+</div>
+<div class="flex flex-col items-end shrink-0">
+<span class="font-headline-sm text-headline-sm font-bold text-white">₹1,200</span>
+<span class="font-label-sm text-label-sm text-secondary font-bold">₹300 your share</span>
+</div>
+</div>
+<!-- Participants Avatar Pill Stack -->
+<div class="flex items-center justify-between mt-3.5 p-2.5 rounded-lg bg-[#111827] border border-[#374151]/70">
+<span class="font-label-sm text-label-sm text-[#9CA3AF] font-medium">Split equally (4 ways):</span>
+<div class="flex items-center -space-x-2">
+<span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-primary-container text-[10px] text-white font-bold ring-2 ring-[#111827]">You</span>
+<span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-secondary-container text-[10px] text-white font-bold ring-2 ring-[#111827]">P</span>
+<span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-tertiary-container text-[10px] text-white font-bold ring-2 ring-[#111827]">V</span>
+<span class="inline-flex items-center justify-center w-6 h-6 rounded-full bg-outline-variant text-[10px] text-white font-bold ring-2 ring-[#111827]">A</span>
+</div>
+</div>
+<!-- Decision Action Buttons -->
+<div class="grid grid-cols-2 gap-2.5 mt-3.5">
+<button class="flex items-center justify-center gap-1.5 h-11 px-4 rounded-full bg-[#00a572] text-[#002113] hover:bg-secondary font-label-lg text-label-lg font-bold shadow-md active:scale-95 transition-all" id="approveExpenseBtn">
+<span class="material-symbols-outlined text-[20px] text-white">check_circle</span>
+<span class="text-white">Approve ✓</span>
+</button>
+<button class="flex items-center justify-center gap-1.5 h-11 px-4 rounded-full bg-tertiary-container text-white font-label-lg text-label-lg font-bold shadow-md active:scale-95 transition-all hover:bg-tertiary-container/90 neon-tax-btn" id="rejectExpenseBtn" style="border: 1.5px solid rgba(255, 178, 183, 0.75);">
+<span class="material-symbols-outlined text-[18px]">celebration</span>
+<span>Reject (Party Tax!)</span>
+</button>
+</div>
+</div>
+<!-- Approved Shared Bills Section -->
+<div class="flex flex-col gap-space-sm mt-1">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-1.5">
+<h2 class="font-headline-sm text-headline-sm font-bold text-white">Approved Shared Bills</h2>
+<span class="px-2.5 py-0.5 rounded-full bg-[#1F2937] border border-[#374151] text-[#9CA3AF] font-label-sm text-label-sm font-semibold">November</span>
+</div>
+<button class="font-label-md text-label-md text-primary font-bold hover:underline">View All</button>
+</div>
+<!-- Expense Rows List -->
+<div class="flex flex-col gap-2.5">
+<!-- Item 1: Flat Rent -->
+<div class="flex items-center justify-between p-3.5 rounded-xl bg-[#161F30] border border-[#374151] shadow-md hover:border-primary/40 transition-colors">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-11 h-11 rounded-full bg-primary/20 border border-primary/30 flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[22px]">roofing</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-headline-sm text-[16px] font-bold text-white truncate">Monthly Flat Rent</span>
+<span class="px-1.5 py-0.2 rounded bg-[#1F2937] border border-[#374151] text-[#9CA3AF] font-label-sm text-[10px] font-semibold shrink-0">Recurring 1st</span>
+</div>
+<span class="font-body-sm text-body-sm text-[#9CA3AF]">Paid by Rohan • Split ₹9,000 each</span>
+</div>
+</div>
+<div class="flex flex-col items-end shrink-0 pl-2">
+<span class="font-headline-sm text-[16px] font-bold text-white">₹36,000</span>
+<span class="font-label-sm text-label-sm text-secondary font-semibold">Settled</span>
+</div>
+</div>
+<!-- Item 2: ACT Wi-Fi -->
+<div class="flex items-center justify-between p-3.5 rounded-xl bg-[#161F30] border border-[#374151] shadow-md hover:border-primary/40 transition-colors">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-11 h-11 rounded-full bg-[#111827] border border-[#374151] flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[22px]">wifi</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-headline-sm text-[16px] font-bold text-white truncate">ACT Fibernet Wi-Fi</span>
+<span class="px-1.5 py-0.2 rounded bg-[#005236]/60 border border-secondary/30 text-secondary font-label-sm text-[10px] font-semibold shrink-0">Auto-split</span>
+</div>
+<span class="font-body-sm text-body-sm text-[#9CA3AF]">Paid by Ananya • Split ₹299 each</span>
+</div>
+</div>
+<div class="flex flex-col items-end shrink-0 pl-2">
+<span class="font-headline-sm text-[16px] font-bold text-white">₹1,196</span>
+<span class="font-label-sm text-label-sm text-secondary">Active</span>
+</div>
+</div>
+<!-- Item 3: House Maid -->
+<div class="flex items-center justify-between p-3.5 rounded-xl bg-[#161F30] border border-[#374151] shadow-md hover:border-primary/40 transition-colors">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-11 h-11 rounded-full bg-[#111827] border border-[#374151] flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[22px]">cleaning_services</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-headline-sm text-[16px] font-bold text-white truncate">House Maid Salary</span>
+</div>
+<span class="font-body-sm text-body-sm text-[#9CA3AF]">Paid by Priya • Split ₹1,000 each</span>
+</div>
+</div>
+<div class="flex flex-col items-end shrink-0 pl-2">
+<span class="font-headline-sm text-[16px] font-bold text-white">₹4,000</span>
+<span class="font-label-sm text-label-sm text-[#9CA3AF]">Nov 5</span>
+</div>
+</div>
+<!-- Item 4: Bescom Electricity -->
+<div class="flex items-center justify-between p-3.5 rounded-xl bg-[#161F30] border border-[#374151] shadow-md hover:border-primary/40 transition-colors">
+<div class="flex items-center gap-3 min-w-0">
+<div class="w-11 h-11 rounded-full bg-[#111827] border border-[#374151] flex items-center justify-center text-primary shrink-0">
+<span class="material-symbols-outlined text-[22px]">electric_bolt</span>
+</div>
+<div class="flex flex-col min-w-0">
+<div class="flex items-center gap-1.5">
+<span class="font-headline-sm text-[16px] font-bold text-white truncate">Bescom Electricity Bill</span>
+</div>
+<span class="font-body-sm text-body-sm text-[#9CA3AF]">Paid by Vikram • Split ₹612.50 each</span>
+</div>
+</div>
+<div class="flex flex-col items-end shrink-0 pl-2">
+<span class="font-headline-sm text-[16px] font-bold text-white">₹2,450</span>
+<span class="font-label-sm text-label-sm text-[#9CA3AF]">Nov 3</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Interactive Feedback Toast -->
+<div class="fixed bottom-24 left-4 right-4 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none" id="actionToast">
+<div class="flex items-center justify-between p-3.5 rounded-xl bg-[#1F2937] border border-[#374151] text-white shadow-2xl">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary text-[20px]" id="toastIcon">celebration</span>
+<span class="font-body-md text-body-md font-medium" id="toastMessage">Vikram nudged on WhatsApp! 🥳</span>
+</div>
+<button class="pointer-events-auto p-1 text-[#9CA3AF] hover:text-white" id="closeToastBtn">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+</div>
+</div>
+<script>
+  (function initFlatHubInteractions() {
+    const nudgeBtn = document.getElementById('nudgeVikramBtn');
+    const approveBtn = document.getElementById('approveExpenseBtn');
+    const rejectBtn = document.getElementById('rejectExpenseBtn');
+    const toast = document.getElementById('actionToast');
+    const toastMsg = document.getElementById('toastMessage');
+    const toastIcon = document.getElementById('toastIcon');
+    const closeToast = document.getElementById('closeToastBtn');
+    const pendingCard = document.getElementById('pendingApprovalCard');
+
+    let toastTimer = null;
+
+    function showNotification(message, iconName) {
+      if (toastTimer) clearTimeout(toastTimer);
+      toastMsg.textContent = message;
+      toastIcon.textContent = iconName;
+      toast.classList.remove('translate-y-20', 'opacity-0', 'pointer-events-none');
+      toast.classList.add('translate-y-0', 'opacity-100');
+
+      toastTimer = setTimeout(() => {
+        hideNotification();
+      }, 3500);
+    }
+
+    function hideNotification() {
+      toast.classList.add('translate-y-20', 'opacity-0', 'pointer-events-none');
+      toast.classList.remove('translate-y-0', 'opacity-100');
+    }
+
+    if (closeToast) {
+      closeToast.addEventListener('click', hideNotification);
+    }
+
+    if (nudgeBtn) {
+      nudgeBtn.addEventListener('click', () => {
+        showNotification('Nudge sent to Vikram! He now owes weekend biryani 🍗', 'sentiment_very_satisfied');
+      });
+    }
+
+    if (approveBtn) {
+      approveBtn.addEventListener('click', () => {
+        pendingCard.style.transform = 'scale(0.96)';
+        pendingCard.style.opacity = '0.5';
+        setTimeout(() => {
+          pendingCard.innerHTML = `
+            <div class="flex items-center justify-between py-2 text-secondary">
+              <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-[24px]">task_alt</span>
+                <span class="font-headline-sm text-headline-sm font-bold text-white">Blinkit Groceries Approved!</span>
+              </div>
+              <span class="font-label-sm text-label-sm font-bold bg-[#005236] border border-secondary/40 text-secondary px-2 py-0.5 rounded-full">Split applied</span>
+            </div>
+          `;
+          pendingCard.style.transform = 'scale(1)';
+          pendingCard.style.opacity = '1';
+        }, 300);
+        showNotification('Approved! ₹300 added to your flat share.', 'check_circle');
+      });
+    }
+
+    if (rejectBtn) {
+      rejectBtn.addEventListener('click', () => {
+        pendingCard.style.transform = 'scale(0.96)';
+        setTimeout(() => {
+          pendingCard.innerHTML = `
+            <div class="flex items-center justify-between py-2 text-tertiary-container">
+              <div class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-[24px]">celebration</span>
+                <span class="font-headline-sm text-headline-sm font-bold text-white">Expense Rejected! Party Tax logged! 🍕</span>
+              </div>
+              <span class="font-label-sm text-label-sm font-bold bg-error-container/70 border border-tertiary/40 text-tertiary px-2 py-0.5 rounded-full">+1 Penalty</span>
+            </div>
+          `;
+          pendingCard.style.transform = 'scale(1)';
+        }, 300);
+        showNotification('Party Tax activated! Priya was notified.', 'celebration');
+      });
+    }
+  })();
+</script></main><nav class="fixed bottom-0 w-full z-50 pb-safe bg-[#0B0F19]/95 backdrop-blur-xl border-t border-[#1F2937]/80 shadow-[0_-4px_20px_rgba(0,0,0,0.5)]" data-active-classes="text-primary [&amp;&gt;div:first-child]:bg-primary/20 [&amp;&gt;div:first-child]:text-primary font-bold"><div class="relative flex items-center justify-around h-20 px-gutter-mobile"><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] gap-space-xs text-[#9CA3AF] hover:text-white transition-colors group" data-path="home" href="#"><div class="w-12 h-7 rounded-full flex items-center justify-center transition-colors group-hover:bg-[#1F2937]"><span class="material-symbols-outlined text-[22px]">account_balance_wallet</span></div><span class="font-label-sm text-label-sm">Home</span></a><a aria-current="page" class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] gap-space-xs transition-colors group text-primary [&amp;&gt;div:first-child]:bg-primary/20 [&amp;&gt;div:first-child]:text-primary font-bold" data-path="my-flat" href="#"><div class="w-12 h-7 rounded-full flex items-center justify-center transition-colors group-hover:bg-[#1F2937]"><span class="material-symbols-outlined text-[22px]">apartment</span></div><span class="font-label-sm text-label-sm">My Flat</span></a><div class="relative flex flex-col items-center justify-center min-w-[56px] min-h-[44px]"><a aria-label="Quick Add Expense" class="-top-5 absolute flex items-center justify-center w-14 h-14 rounded-full bg-primary-container text-white shadow-[0_10px_25px_-3px_rgba(128,131,255,0.45)] ring-4 ring-[#0B0F19] active:scale-95 transition-transform hover:brightness-110" data-path="quick-add-expense" href="#"><span class="material-symbols-outlined text-[28px]">add</span></a></div><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] gap-space-xs text-[#9CA3AF] hover:text-white transition-colors group" data-path="insights" href="#"><div class="w-12 h-7 rounded-full flex items-center justify-center transition-colors group-hover:bg-[#1F2937]"><span class="material-symbols-outlined text-[22px]">pie_chart</span></div><span class="font-label-sm text-label-sm">Insights</span></a><a class="flex flex-col items-center justify-center min-w-[56px] min-h-[44px] gap-space-xs text-[#9CA3AF] hover:text-white transition-colors group" data-path="party-zone" href="#"><div class="w-12 h-7 rounded-full flex items-center justify-center transition-colors group-hover:bg-[#1F2937]"><span class="material-symbols-outlined text-[22px]">celebration</span></div><span class="font-label-sm text-label-sm">Party Zone</span></a></div></nav>
+
+</body></html>
